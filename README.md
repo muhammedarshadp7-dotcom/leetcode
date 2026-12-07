@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0058-length-of-last-word) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
+| [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [1108-defanging-an-ip-address](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Math
 |  |
@@ -43,10 +44,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
+| [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 ## Divide and Conquer
 |  |
 | ------- |
