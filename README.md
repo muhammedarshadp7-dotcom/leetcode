@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 | [2235-add-two-integers](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/2469-convert-the-temperature) |
 ## Binary Search
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0069-sqrtx) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Newton's Method
 |  |
 | ------- |
@@ -38,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,11 +48,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -127,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0136-single-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0190-reverse-bits) |
+| [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Linked List
 |  |
 | ------- |
