@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0136-single-number) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
+| [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -49,12 +50,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
+| [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Sorting
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0049-group-anagrams) |
+| [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 ## Divide and Conquer
