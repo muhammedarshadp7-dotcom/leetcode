@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0283-move-zeroes) |
 ## Hash Table
 |  |
 | ------- |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0234-palindrome-linked-list) |
+| [0283-move-zeroes](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0283-move-zeroes) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
