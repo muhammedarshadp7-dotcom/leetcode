@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
+| [0338-counting-bits](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0338-counting-bits) |
 ## Stack
 |  |
 | ------- |
@@ -143,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0190-reverse-bits) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0338-counting-bits) |
 ## Linked List
 |  |
 | ------- |
