@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0374-guess-number-higher-or-lower](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 ## Newton's Method
 |  |
 | ------- |
@@ -154,4 +155,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0234-palindrome-linked-list](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0234-palindrome-linked-list) |
+## Interactive
+|  |
+| ------- |
+| [0374-guess-number-higher-or-lower](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 <!---LeetCode Topics End-->
