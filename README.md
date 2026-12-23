@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0058-length-of-last-word) |
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
+| [0434-number-of-segments-in-a-string](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0434-number-of-segments-in-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Math
 |  |
