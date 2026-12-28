@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0139-word-break) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0434-number-of-segments-in-a-string](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0434-number-of-segments-in-a-string) |
+| [1002-find-common-characters](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1002-find-common-characters) |
 | [1108-defanging-an-ip-address](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1108-defanging-an-ip-address) |
 ## Math
 |  |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0283-move-zeroes) |
+| [1002-find-common-characters](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1002-find-common-characters) |
 ## Hash Table
 |  |
 | ------- |
@@ -56,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [1002-find-common-characters](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1002-find-common-characters) |
 ## Sorting
 |  |
 | ------- |
