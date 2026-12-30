@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [1185-day-of-the-week](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1185-day-of-the-week) |
 | [2235-add-two-integers](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/2235-add-two-integers) |
 | [2469-convert-the-temperature](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/2469-convert-the-temperature) |
 ## Binary Search
