@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0374-guess-number-higher-or-lower](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0374-guess-number-higher-or-lower) |
 ## Newton's Method
 |  |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1002-find-common-characters](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1002-find-common-characters) |
 ## Hash Table
 |  |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1002-find-common-characters](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/1002-find-common-characters) |
 ## Sorting
 |  |
@@ -67,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0268-missing-number) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -120,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0202-happy-number) |
 | [0234-palindrome-linked-list](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/muhammedarshadp7-dotcom/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
